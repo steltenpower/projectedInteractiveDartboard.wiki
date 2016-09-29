@@ -1,0 +1,1 @@
+Just some fun and a way to show some statistics, including cross-correlation implemented by a Gauss filter
